@@ -5,7 +5,10 @@ Your support is greatly appreciated! :+1:
 If this source code is helpful, please support me by [sponsoring this repo!](https://github.com/sponsors/satoshi0212)
 
 # visionOS_30Days
-30 days of visionOS challenge.
+
+A collection of 40 progressive visionOS app examples demonstrating spatial computing features on Apple Vision Pro. Each day is a self-contained Xcode project covering a wide range of visionOS capabilities — from basic SwiftUI windows and 3D model rendering to immersive spaces, ARKit sessions, RealityKit effects, Metal shaders, and real-world integrations like Slack and HLS streaming.
+
+**Tech stack:** SwiftUI · RealityKit · ARKit · AVKit · Metal · Combine · Swift Observation
 
 I took on the challenge of implementing diverse visionOS features.
 
